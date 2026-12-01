@@ -108,12 +108,13 @@ Runs natively on both **Apple Silicon** and **Intel** — one universal app, no 
 | 🟢 | **Sonoma** | 14 | ✅ Fully supported |
 | 🟢 | **Sequoia** | 15.0 – 15.3 | ✅ Fully supported |
 | 🟡 | **Sequoia** | 15.4+ | ⚠️ Island works, but Apple limited system *Now Playing*, so song info may not appear |
+| 🟡 | **Tahoe** and later | 26+ | ⚠️ Same as Sequoia 15.4+ |
 
 <div align="center">
 
 <table>
 <tr><th>Chip</th><th>Status</th></tr>
-<tr><td>🍎 Apple Silicon (M1–M4)</td><td>✅ Native</td></tr>
+<tr><td>🍎 Apple Silicon (M1 and newer)</td><td>✅ Native</td></tr>
 <tr><td>💻 Intel</td><td>✅ Native</td></tr>
 </table>
 
@@ -138,6 +139,6 @@ Login* first if you had it on.)
 
 <br/>
 
-Made to be calm, fast, and yours · Made in Moldova 🇲🇩
+**Calm, capable and yours** · Made in Moldova 🇲🇩
 
 </div>
