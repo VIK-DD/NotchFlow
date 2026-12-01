@@ -436,7 +436,10 @@ final class NowPlayingViewModel: ObservableObject {
         }.value
         
         guard let stringValue = value, !stringValue.isEmpty else { return nil }
-        return URL(string: stringValue)
+        // Only fetch artwork over HTTPS: whatever the player reports is downloaded
+        // as-is, so a file:// or plain-http value is refused rather than followed.
+        guard let url = URL(string: stringValue), url.scheme?.lowercased() == "https" else { return nil }
+        return url
     }
 }
 
